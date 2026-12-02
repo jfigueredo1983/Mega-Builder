@@ -1,0 +1,5 @@
+* text=auto
+*.vue text eol=lf
+*.sh text eol=lf
+views/dist/*.js text eol=lf
+views/dist/*.css text eol=lf

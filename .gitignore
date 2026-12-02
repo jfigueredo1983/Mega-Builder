@@ -19,6 +19,7 @@ Thumbs.db
 .idea/
 .vscode/
 *.log
+.tmp.driveupload/
 
 # Test tooling output
 .phpunit.cache/
